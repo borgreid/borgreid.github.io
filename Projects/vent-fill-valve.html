@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vent Valve | Reid Borg</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header class="navbar">
+        <nav class="nav-container" aria-label="Portfolio">
+            <a href="../index.html" class="logo">Reid Borg.</a>
+            <div class="nav-links">
+                <a href="../index.html#projects">Engineering Projects</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container project-page fill-panel-page vent-valve-page">
+        <header class="chimera-intro" id="vent-valve">
+            <p class="eyebrow">Propulsion Component Design</p>
+            <h1>Vent Valve</h1>
+            <p>Iterative development of a pneumatically actuated oxidizer vent valve.</p>
+            <ul class="fill-panel-tags"><li>Mechanical Design</li><li>Failure Analysis</li><li>Sealing Systems</li><li>Precision Machining</li><li>Iterative Design</li></ul>
+        </header>
+
+        <nav class="project-page-nav" aria-label="Hybrid rocket engine projects">
+            <a href="hybrid-rocket-engine.html">Engine Overview</a>
+            <a href="coaxial-sleeve-valve.html">Coaxial Sleeve Valve</a>
+            <a href="vent-fill-valve.html" aria-current="page">Vent Valve</a>
+            <a href="fill-valve.html">Fill Valve</a>
+            <a href="high-pressure-fluid-systems.html">High Pressure Fluid Systems</a>
+        </nav>
+
+        <section class="fill-panel-section" aria-labelledby="vent-overview">
+            <h2 id="vent-overview">System Overview</h2>
+            <p>Nitrous oxide is self-pressurizing. During filling, vapour collects above the liquid in Chimera&rsquo;s tank. The vent valve lets that vapour escape so the tank can take on more liquid oxidizer.</p>
+        </section>
+
+        <section class="fill-panel-section" aria-labelledby="vent-v1">
+            <p class="eyebrow">Generation 01 | 2024&ndash;2025</p>
+            <h2 id="vent-v1">Vent Valve V1 &mdash; Initial Design</h2>
+            <div class="fill-panel-layout valve-bay-content vent-valve-v1-layout">
+                <div>
+                    <p>I designed and manufactured V1 for the 2024&ndash;2025 engine. It was my first valve design. A spring biased it open so the tank could vent if pneumatic actuation pressure was lost.</p>
+                    <h3>Design Challenges</h3>
+                    <section class="valve-bay-detail">
+                        <h4>Operating Limitations</h4>
+                        <p>V1 was designed around a maximum oxidizer pressure of 750 psi. At Launch Canada 2025, the outdoor temperature exceeded 30&nbsp;&deg;C. The resulting vapour pressure exceeded the valve&rsquo;s design assumptions, and the valve remained open.</p>
+                    </section>
+                    <section class="valve-bay-detail">
+                        <h4>Sealing Reliability</h4>
+                        <p>The stem O-ring passed across the edge of the vent opening during actuation. Repeated contact could shear the seal, leading to inconsistent sealing after roughly 10 actuations.</p>
+                    </section>
+                </div>
+                <figure class="project-figure valve-bay-figure">
+                    <a class="fill-panel-diagram-link" href="../Images/Vent%20Valve%20V1%20Exploded.jpg"><img src="../Images/Vent%20Valve%20V1%20Exploded.jpg" alt="Exploded CAD assembly of the first-generation vent valve." loading="lazy" decoding="async"></a>
+                    <figcaption>Exploded CAD assembly of the first-generation vent valve.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="fill-panel-section fill-panel-closing" aria-labelledby="vent-iteration">
+            <h2 id="vent-iteration">From Design Challenges to Engineering Improvements</h2>
+            <p>The limitations identified during testing and operation of the first-generation valve established the foundation for the second design iteration, with an emphasis on reliability, durability, and mechanical packaging.</p>
+        </section>
+
+        <section class="fill-panel-section" aria-labelledby="vent-v2">
+            <p class="eyebrow">Generation 02 | Improved Design</p>
+            <h2 id="vent-v2">Vent Valve V2 &mdash; Redesigned Assembly</h2>
+            <div class="fill-panel-layout fill-panel-layout-reverse valve-bay-content">
+                <div>
+                    <h3>Improved Operating Reliability</h3>
+                    <p>I raised V2&rsquo;s design pressure to 1,000 psi to match the oxidizer tank&rsquo;s design pressure and better account for warm-weather conditions.</p>
+                    <section class="valve-bay-detail">
+                        <h3>Improved Sealing Durability</h3>
+                        <p>V2 replaced the sliding Buna O-ring seal with a PTFE tip that seated against the housing. The redesigned valve completed more than 75 actuations in testing.</p>
+                    </section>
+                    <section class="valve-bay-detail">
+                        <h3>Compact Mechanical Packaging</h3>
+                        <p>The revised seal and packaging reduced overall valve height by 30%, improving integration within the upper valve bay.</p>
+                    </section>
+                </div>
+                <figure class="project-figure valve-bay-figure">
+                    <a class="fill-panel-diagram-link" href="../Images/Vent%20Valve%202.jpg"><img src="../Images/Vent%20Valve%202.jpg" alt="CAD cross-section of the second-generation vent valve." loading="lazy" decoding="async"></a>
+                    <figcaption>CAD cross-section of the second-generation vent valve.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="fill-panel-section chimera-specifications" aria-labelledby="vent-improvements">
+            <h2 id="vent-improvements">Design Improvements at a Glance</h2>
+            <dl class="chimera-metrics">
+                <div>
+                    <dt>Reduction in overall valve height</dt>
+                    <dd>30%</dd>
+                </div>
+                <div>
+                    <dt>Reported actuations during V2 testing</dt>
+                    <dd>75+</dd>
+                </div>
+                <div>
+                    <dt>Reported V2 actuation count relative to V1</dt>
+                    <dd>7.5&times;+</dd>
+                </div>
+            </dl>
+            <table aria-label="Vent valve design comparison">
+                <thead>
+                    <tr>
+                        <th scope="col">Design Characteristic</th>
+                        <th scope="col">Vent Valve V1</th>
+                        <th scope="col">Vent Valve V2</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><th scope="row">Design generation</th><td>Initial design</td><td>Redesigned assembly</td></tr>
+                    <tr><th scope="row">Reported actuation count</th><td>Approximately 10</td><td>More than 75</td></tr>
+                    <tr><th scope="row">Relative valve height</th><td>100%</td><td>70%</td></tr>
+                    <tr><th scope="row">Sealing reliability</th><td>Inconsistent</td><td>Improved</td></tr>
+                    <tr><th scope="row">Mechanical packaging</th><td>Original configuration</td><td>More compact configuration</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="fill-panel-section fill-panel-closing" aria-labelledby="vent-takeaways">
+            <h2 id="vent-takeaways">Engineering Takeaways</h2>
+            <p>Developing the vent valve showed me the importance of validating designs against real-world operating conditions. Iterating through design, manufacturing, testing, and failure analysis deepened my understanding of sealing reliability, material selection, mechanical packaging, and design validation.</p>
+            <ul class="fill-panel-tags"><li>Failure Analysis</li><li>Iterative Design</li><li>Material Selection</li><li>Mechanical Packaging</li><li>Precision Manufacturing</li><li>Design Validation</li></ul>
+        </section>
+
+        <section class="fill-panel-section" aria-labelledby="vent-valve-images">
+            <h2 id="vent-valve-images">Additional Vent Valve Images</h2>
+            <div class="vent-valve-photo-grid">
+                <figure class="project-figure valve-bay-figure">
+                    <a class="fill-panel-diagram-link" href="../Images/Old%20Vent%20Valve.png"><img src="../Images/Old%20Vent%20Valve.png" alt="Manufactured first-generation vent valve." loading="lazy" decoding="async"></a>
+                    <figcaption>Manufactured first-generation vent valve.</figcaption>
+                </figure>
+                <figure class="project-figure valve-bay-figure">
+                    <a class="fill-panel-diagram-link" href="../Images/Vent%20Valve%201.jpg"><img src="../Images/Vent%20Valve%201.jpg" alt="Exterior CAD view of the second-generation vent valve." loading="lazy" decoding="async"></a>
+                    <figcaption>Exterior CAD view of the second-generation vent valve.</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer class="container footer">
+        <p>&copy; Reid Borg | Engineering Portfolio</p>
+    </footer>
+</body>
+</html>

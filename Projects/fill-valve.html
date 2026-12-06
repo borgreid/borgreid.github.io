@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fill Valve | Reid Borg</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header class="navbar">
+        <nav class="nav-container" aria-label="Portfolio">
+            <a href="../index.html" class="logo">Reid Borg.</a>
+            <div class="nav-links">
+                <a href="../index.html#projects">Engineering Projects</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container project-page fill-panel-page fill-valve-page">
+        <header class="chimera-intro">
+            <p class="eyebrow">Propulsion Component Design</p>
+            <h1>Fill Valve</h1>
+            <p>Development of a compact oxidizer fill valve with an emphasis on mechanical reliability and system integration.</p>
+            <ul class="fill-panel-tags" aria-label="Engineering skills">
+                <li>Mechanical Design</li>
+                <li>Material Selection</li>
+                <li>Failure Analysis</li>
+                <li>Sealing Systems</li>
+                <li>Mechanical Integration</li>
+            </ul>
+        </header>
+
+        <nav class="project-page-nav" aria-label="Hybrid rocket engine projects">
+            <a href="hybrid-rocket-engine.html">Engine Overview</a>
+            <a href="coaxial-sleeve-valve.html">Coaxial Sleeve Valve</a>
+            <a href="vent-fill-valve.html">Vent Valve</a>
+            <a href="fill-valve.html" aria-current="page">Fill Valve</a>
+            <a href="high-pressure-fluid-systems.html">High Pressure Fluid Systems</a>
+        </nav>
+
+        <section class="fill-panel-section fill-panel-layout" aria-labelledby="fill-valve">
+            <div>
+                <h2 id="fill-valve">System Overview</h2>
+                <p>The fill valve serves two primary functions within the oxidizer management system.</p>
+                <ul>
+                    <li>Control oxidizer loading during ground operations.</li>
+                    <li>Allow oxidizer removal in the event of a launch abort.</li>
+                </ul>
+                <p>The fill valve incorporates design principles from <a class="chimera-link" href="vent-fill-valve.html#vent-v2">Vent Valve V2</a>, with an emphasis on sealing reliability, mechanical durability, and compact packaging.</p>
+                <p>The fill valve has a nominal effective fill diameter of &#8540; inch. Pressure at both the inlet and outlet creates lateral loading on its stem.</p>
+            </div>
+            <figure class="project-figure valve-bay-figure">
+                <a class="fill-panel-diagram-link" href="../Images/Fill%20Valve%201.jpg" aria-label="View full-resolution exterior cad view of the fill valve">
+                    <img src="../Images/Fill%20Valve%201.jpg" alt="Exterior CAD view of the fill valve" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Fill valve assembly developed for the onboard oxidizer system.</figcaption>
+            </figure>
+        </section>
+
+        <section class="fill-panel-section" aria-labelledby="fill-valve-challenges">
+            <h2 id="fill-valve-challenges">Design Challenges and Improvements</h2>
+            <section class="valve-bay-content">
+                <h3><span class="valve-bay-number" aria-hidden="true">01</span> Mechanical Loading and Material Selection</h3>
+                <p>During initial testing, lateral loading permanently deformed the 6061-T6 aluminum stem. The valve could no longer seat correctly and maintain a reliable seal.</p>
+                <p>After analysing the failure, I remanufactured the stem in 316 stainless steel. No further sealing issues were observed during subsequent testing.</p>
+                <p>The failure reinforced the importance of evaluating lateral loads alongside the primary forces acting on a component.</p>
+                <ol class="fill-valve-progression" role="list" aria-label="Development process">
+                    <li>Initial Testing</li>
+                    <li><span aria-hidden="true">&rarr;</span> Failure Analysis</li>
+                    <li><span aria-hidden="true">&rarr;</span> Material Reassessment</li>
+                    <li><span aria-hidden="true">&rarr;</span> Validation</li>
+                </ol>
+            </section>
+
+            <div class="fill-panel-layout fill-panel-layout-reverse valve-bay-content">
+                <div>
+                    <section class="valve-bay-detail">
+                        <h3><span class="valve-bay-number" aria-hidden="true">02</span> Sealing Reliability</h3>
+                        <p>The fill valve adopted the PTFE sealing tip from Vent Valve V2. That design carried over lessons about seal durability, material compatibility, and repeated actuation.</p>
+                    </section>
+                    <section class="valve-bay-detail">
+                        <h3><span class="valve-bay-number" aria-hidden="true">03</span> Mechanical Packaging</h3>
+                        <p>The coaxial sleeve valve occupies the centre of the lower valve bay, leaving limited space for the fill valve. A conventional bolted cap would not fit, so we used snap-ring retention to keep the cap within the available space.</p>
+                    </section>
+                </div>
+                <figure class="project-figure valve-bay-figure">
+                    <a class="fill-panel-diagram-link" href="../Images/Fill%20Valve%202.jpg" aria-label="View full-resolution cad cross-section of the fill valve">
+                        <img src="../Images/Fill%20Valve%202.jpg" alt="CAD cross-section of the fill valve" loading="lazy" decoding="async">
+                    </a>
+                    <figcaption>Additional view of the fill valve assembly.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="fill-panel-section" aria-labelledby="fill-valve-outcomes">
+            <h2 id="fill-valve-outcomes">Design Outcomes</h2>
+            <div class="fill-panel-features">
+                <article>
+                    <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-8 10-8 10S4 17 4 12V6z M8 12l3 3 5-6"/></svg>
+                    <h3>Improved Mechanical Reliability</h3>
+                    <p>No further sealing issues were observed following the component redesign.</p>
+                </article>
+                <article>
+                    <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C9 7 5 11 5 15a7 7 0 0 0 14 0c0-4-4-8-7-13z M9 16l2 2 4-4"/></svg>
+                    <h3>Sealing Durability</h3>
+                    <p>The fill valve incorporated lessons from the development of Vent Valve V2.</p>
+                </article>
+                <article>
+                    <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l9-4 9 4v10l-9 4-9-4z M3 7l9 4 9-4 M12 11v10"/></svg>
+                    <h3>Compact Integration</h3>
+                    <p>The assembly fits within the space available in the lower valve bay.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="fill-panel-section fill-panel-closing" aria-labelledby="fill-valve-takeaways">
+            <h2 id="fill-valve-takeaways">Engineering Takeaways</h2>
+            <p>The development of the fill valve required balancing several competing engineering requirements, including mechanical strength, sealing reliability, compact packaging, and integration within a larger mechanical system.</p>
+            <p>The project reinforced the importance of evaluating individual components within the context of a complete assembly, particularly when addressing complex loading conditions and restrictive packaging requirements.</p>
+            <ul class="fill-panel-tags" aria-label="Engineering skills">
+                <li>Mechanical Strength and Material Selection</li>
+                <li>Sealing Reliability</li>
+                <li>Compact Mechanical Packaging</li>
+                <li>Component Retention and Assembly</li>
+                <li>Failure Analysis</li>
+                <li>Iterative Design</li>
+                <li>System Integration</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="container footer">
+        <p>&copy; Reid Borg | Engineering Portfolio</p>
+    </footer>
+</body>
+</html>

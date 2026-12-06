@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coaxial Sleeve Valve | Reid Borg</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header class="navbar">
+        <nav class="nav-container" aria-label="Portfolio">
+            <a href="../index.html" class="logo">Reid Borg.</a>
+            <div class="nav-links">
+                <a href="hybrid-rocket-engine.html">Back to Chimera</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container project-page">
+        <div class="valve-case-layout">
+            <article class="valve-case-copy">
+                <div class="chimera-intro">
+                    <h1>Coaxial Sleeve Valve</h1>
+                    <p class="chimera-role">Chimera &middot; Main Oxidizer Valve</p>
+                    <p>Chimera needed a main oxidizer valve that could pass more flow within a tight airframe. The off-the-shelf options we evaluated were too large or too heavy, so our team developed a custom coaxial sleeve valve with an aluminum body.</p>
+                </div>
+            </article>
+            <div class="valve-side-gallery">
+                <figure class="project-figure">
+                    <img src="../Images/coaxial-sleeve-valve.png" alt="CAD view of the coaxial sleeve valve" loading="lazy" decoding="async">
+                    <figcaption>CAD view of the coaxial sleeve valve</figcaption>
+                </figure>
+            </div>
+        </div>
+
+        <div class="valve-case-layout">
+            <section class="valve-case-copy" aria-labelledby="valve-flow">
+                <h2 id="valve-flow">More flow in the available space</h2>
+                <p>Increasing the nominal diameter from &#190; inch to 1 inch gave us roughly 78% more nominal flow area. The sleeve&#8217;s sealing geometry helped reduce the force needed to actuate the valve. The valve also had to close on loss of pneumatic pressure, so we used a spring to bias it closed.</p>
+            </section>
+            <div class="valve-side-gallery">
+                <div class="valve-state-pair">
+                    <figure class="project-figure">
+                        <img src="../Images/Coax%20Open.png" alt="Sleeve in the open position" loading="lazy" decoding="async">
+                        <figcaption>Sleeve in the open position</figcaption>
+                    </figure>
+                    <figure class="project-figure">
+                        <img src="../Images/Coax%20Closed.png" alt="Sleeve in the closed position" loading="lazy" decoding="async">
+                        <figcaption>Sleeve in the closed position</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+
+        <div class="valve-case-layout">
+            <section class="valve-case-copy" aria-labelledby="valve-testing">
+                <h2 id="valve-testing">Manufacturing and testing</h2>
+                <p>We released the design for manufacturing in November 2025. The first valve body, machined manually, exposed a tolerance problem during testing. Slight misalignment and tighter-than-expected O-ring groove clearances increased friction and side loading. An externally machined body resolved those issues.</p>
+                <p>In February, the valve passed hydrostatic pressure testing, dry actuation testing with nitrogen, and cold-flow testing with carbon dioxide. We used the cold-flow tests to assess flow performance and actuation time. The valve also actuated at a lower pilot pressure than originally planned in testing.</p>
+                <p>For bench testing, we used a magnetic ring and Hall-effect sensor to confirm sleeve position and check that the solenoid ports were connected as intended. We modelled the magnetic field in Python to select the sensor. We left the instrumentation out of the hot-fire configuration to simplify the assembly.</p>
+            </section>
+            <div class="valve-side-gallery">
+                <figure class="project-figure">
+                    <img src="../Images/Coax%20Magnetic%20Field.png" alt="Magnetic field model for the sleeve position sensor" loading="lazy" decoding="async">
+                    <figcaption>Magnetic field model for the sleeve position sensor</figcaption>
+                </figure>
+            </div>
+        </div>
+        <div class="valve-bottom-gallery chimera-gallery-grid">
+            <figure class="project-figure">
+                <img src="../Images/Coax%20hand.jpg" alt="Assembled valve held above a workbench" loading="lazy" decoding="async">
+                <figcaption>Assembled coaxial sleeve valve</figcaption>
+            </figure>
+            <figure class="project-figure">
+                <img src="../Images/Lower%20Valve%20Bay%20CAD.jpg" alt="Coaxial sleeve valve in the lower valve bay assembly" loading="lazy" decoding="async">
+                <figcaption>CAD view of the coaxial sleeve valve integrated into the lower valve bay</figcaption>
+            </figure>
+        </div>
+    </main>
+
+    <footer class="container footer">
+        <p>&copy; Reid Borg | Engineering Portfolio</p>
+    </footer>
+</body>
+</html>

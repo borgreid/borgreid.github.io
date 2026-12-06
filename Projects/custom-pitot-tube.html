@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Pitot Tube | Reid Borg</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header class="navbar">
+        <nav class="nav-container" aria-label="Portfolio">
+            <a href="../index.html" class="logo">Reid Borg.</a>
+            <div class="nav-links">
+                <a href="../index.html#projects">Engineering Projects</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container project-page fill-panel-page pitot-page">
+        <header class="chimera-intro">
+            <p class="eyebrow">Aerodynamic Instrumentation</p>
+            <h1>Custom Pitot Tube</h1>
+            <p class="chimera-role">First-Year Engineering Team Project</p>
+            <p>Design, simulation, manufacturing, and experimental evaluation of a custom airspeed measurement system.</p>
+            <ul class="fill-panel-tags" aria-label="Engineering disciplines">
+                <li>Aerodynamics</li>
+                <li>CFD</li>
+                <li>Instrumentation</li>
+                <li>Arduino</li>
+                <li>Python</li>
+                <li>Experimental Testing</li>
+            </ul>
+        </header>
+
+        <figure class="project-figure valve-bay-figure valve-bay-content" id="pitot-simulation">
+            <a class="fill-panel-diagram-link" href="../Images/Pitot%20Tube%20Simulation.jpg" aria-label="View full-resolution image: CFD simulation of the custom pitot tube at Mach 2">
+                <img src="../Images/Pitot%20Tube%20Simulation.jpg" alt="CFD simulation of the custom pitot tube at Mach 2" decoding="async">
+            </a>
+            <figcaption>Computational fluid dynamics simulation of the custom pitot tube at Mach 2.</figcaption>
+        </figure>
+
+        <dl class="pitot-metrics" aria-label="Project objectives, test result, and team size">
+            <div>
+                <dt>Target measurement capability</dt>
+                <dd>Mach 3</dd>
+            </div>
+            <div>
+                <dt>Project budget constraint</dt>
+                <dd>$100</dd>
+            </div>
+            <div>
+                <dt>Agreement with reference speed during subsonic vehicle testing</dt>
+                <dd>Within 5%</dd>
+            </div>
+            <div>
+                <dt>Engineering design team</dt>
+                <dd>5 Members</dd>
+            </div>
+        </dl>
+
+        <section class="fill-panel-section fill-panel-layout" aria-labelledby="pitot-overview">
+            <div>
+                <h2 id="pitot-overview">Project Overview</h2>
+                <p>During my first year of engineering, I worked in a team of five to design, manufacture, and test a custom pitot tube intended for a sounding rocket.</p>
+                <p>We set three design objectives.</p>
+                <ul>
+                    <li>Develop a compact pitot tube that could mount to the nose of a sounding rocket.</li>
+                    <li>Accommodate airspeed measurements up to Mach 3.</li>
+                    <li>Complete the project within a $100 budget.</li>
+                </ul>
+                <p>The project introduced me to aerodynamic instrumentation, computational fluid dynamics (CFD), sensor integration, and experimental data analysis.</p>
+            </div>
+            <figure class="project-figure valve-bay-figure">
+                <a class="fill-panel-diagram-link" href="../Images/Pitot%20Tube.png" aria-label="View full-resolution image: Manufactured custom pitot tube">
+                    <img src="../Images/Pitot%20Tube.png" alt="Manufactured custom pitot tube" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Manufactured custom pitot tube developed during my first-year engineering project.</figcaption>
+            </figure>
+        </section>
+
+        <section class="fill-panel-section" aria-labelledby="pitot-principle">
+            <h2 id="pitot-principle">Operating Principle</h2>
+            <p>A pitot-static tube measures the difference between total pressure and static pressure. Under incompressible flow conditions, Bernoulli&rsquo;s principle relates that pressure difference to airspeed.</p>
+            <div class="pitot-equation fill-panel-closing">
+                <math display="block">
+                    <mi>v</mi>
+                    <mo>=</mo>
+                    <msqrt>
+                        <mfrac>
+                            <mrow><mn>2</mn><mi>&#916;P</mi></mrow>
+                            <mi>&#961;</mi>
+                        </mfrac>
+                    </msqrt>
+                </math>
+                <dl>
+                    <div><dt><var>v</var></dt><dd>Airspeed</dd></div>
+                    <div><dt><var>&#916;P</var></dt><dd>Differential pressure</dd></div>
+                    <div><dt><var>&#961;</var></dt><dd>Air density</dd></div>
+                </dl>
+            </div>
+            <p>At higher Mach numbers, compressibility and shock-wave effects also affect how pressure measurements are interpreted.</p>
+        </section>
+
+        <section class="fill-panel-section" aria-labelledby="pitot-cfd">
+            <p class="eyebrow">01 / Simulation</p>
+            <h2 id="pitot-cfd">Computational Fluid Dynamics</h2>
+            <p>We ran CFD simulations at Mach 2 to examine the airflow around the pitot tube and evaluate the aerodynamic assumptions behind the pressure measurements. I gained experience using CFD to evaluate a design before testing it.</p>
+            <ul class="fill-panel-tags" aria-label="Simulation focus">
+                <li>Aerodynamic Analysis</li>
+                <li>Flow Behaviour</li>
+                <li>Design Evaluation</li>
+            </ul>
+            <p><a class="chimera-link" href="#pitot-simulation">Return to the Mach 2 simulation</a></p>
+        </section>
+
+        <section class="fill-panel-section" aria-labelledby="pitot-instrumentation">
+            <p class="eyebrow">02 / Data Acquisition</p>
+            <h2 id="pitot-instrumentation">Instrumentation and Data Processing</h2>
+            <p>An Arduino-based data acquisition system recorded pressure sensor measurements during testing. We then used a custom Python program to convert the recorded measurements into airspeed estimates.</p>
+            <p>This gave me practice integrating mechanical hardware, electronic instrumentation, and software into a complete measurement system.</p>
+            <ol class="pitot-workflow" role="list" aria-label="Measurement and data processing">
+                <li><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18a8 8 0 1 1 16 0zM12 15l4-5"/></svg> Instrumentation</li>
+                <li><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6h12v12H6zM9 3v3m6-3v3M9 18v3m6-3v3M3 9h3m-3 6h3m12-6h3m-3 6h3"/></svg> Arduino</li>
+                <li><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5m8-10l5 5-5 5m-3-13l-2 16"/></svg> Python</li>
+                <li><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v16h16M7 15l4-4 4 2 5-6"/></svg> Data Analysis</li>
+            </ol>
+        </section>
+
+        <section class="fill-panel-section fill-panel-closing" aria-labelledby="pitot-testing">
+            <p class="eyebrow">03 / Validation</p>
+            <h2 id="pitot-testing">Experimental Testing</h2>
+            <p>We tested the pitot tube using a moving vehicle to compare the estimated airspeed with a reference speed. The tests were subsonic and demonstrated that the measurement and data acquisition system worked within the tested range.</p>
+            <p class="pitot-result"><strong>Within 5%</strong>Agreement with reference speed during vehicle-based testing.</p>
+        </section>
+
+        <section class="fill-panel-section fill-panel-layout fill-panel-layout-reverse" aria-labelledby="pitot-takeaways">
+            <div>
+                <h2 id="pitot-takeaways">Mechanical Design and Engineering Takeaways</h2>
+                <p>Developing the pitot tube gave me experience across several engineering disciplines.</p>
+                <ul class="valve-bay-components">
+                    <li>Aerodynamics and fluid mechanics</li>
+                    <li>Computational fluid dynamics</li>
+                    <li>Mechanical design and manufacturing</li>
+                    <li>Sensor integration and instrumentation</li>
+                    <li>Arduino-based data acquisition</li>
+                    <li>Python programming and data processing</li>
+                    <li>Experimental testing and validation</li>
+                    <li>Design within budget constraints</li>
+                </ul>
+            </div>
+            <figure class="project-figure valve-bay-figure">
+                <a class="fill-panel-diagram-link" href="../Images/Pitot%20Tube%20Cross%20Section.jpg" aria-label="View full-resolution image: Cross-section of the custom pitot tube">
+                    <img src="../Images/Pitot%20Tube%20Cross%20Section.jpg" alt="Cross-section of the custom pitot tube" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Cross-sectional view of the custom pitot tube design.</figcaption>
+            </figure>
+        </section>
+
+        <p class="pitot-reflection">This project provided an early opportunity to apply theoretical engineering principles to a physical system while developing my technical problem-solving and teamwork skills.</p>
+    </main>
+
+    <footer class="container footer">
+        <p>&copy; Reid Borg | Engineering Portfolio</p>
+    </footer>
+</body>
+</html>

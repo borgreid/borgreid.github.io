@@ -1,83 +1,265 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Reid Borg | Engineering Portfolio</title>
+
     <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 
 <body>
 
-    <nav>
-        <a class="logo" href="index.html">Reid Borg</a>
-        <div>
-            <a href="#about">About</a>
-            <a href="#projects">Projects</a>
+    <!-- =================================
+         NAVIGATION BAR
+    ================================== -->
+
+    <nav class="navbar">
+        <div class="nav-container">
+
+            <a href="index.html" class="logo">Reid Borg.</a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="#projects">Projects</a>
+                <a href="resume.pdf" target="_blank">Résumé</a>
+            </div>
+
         </div>
     </nav>
 
-    <header id="about">
-        <p class="subtitle">MECHANICAL ENGINEERING</p>
-        <h1>Hi, I'm Reid Borg.</h1>
 
-        <p>
-            I'm a mechanical engineering student at Queen's University
-            with a passion for aerospace, propulsion systems,
-            mechanical design and manufacturing.
-        </p>
+    <!-- =================================
+         INTRODUCTION
+    ================================== -->
 
-        <p>
-            I enjoy solving complex engineering problems and
-            taking projects from concept to reality through
-            design, analysis, manufacturing and testing.
-        </p>
-    </header>
+    <header class="hero container">
 
-    <main id="projects">
+        <div class="hero-text">
 
-        <h2>Engineering Projects</h2>
+            <p class="eyebrow">
+                QUEEN'S UNIVERSITY | MECHANICAL ENGINEERING
+            </p>
 
-        <div class="project-grid">
+            <h1>Hi, I'm Reid Borg.</h1>
 
-            <article class="project">
-                <div class="project-image">Project Image</div>
-                <h3>Coaxial Sleeve Valve</h3>
-                <p>Queen's Rocket Engineering Team</p>
-            </article>
+            <p>
+                I'm a mechanical engineering student at Queen's
+                University with a passion for aerospace, propulsion
+                systems, mechanical design and manufacturing.
+            </p>
 
-            <article class="project">
-                <div class="project-image">Project Image</div>
-                <h3>Vent & Fill Valve Development</h3>
-                <p>Mechanical Design and Manufacturing</p>
-            </article>
+            <p>
+                I enjoy solving complex engineering problems and
+                taking projects from concept to reality through
+                design, analysis, manufacturing and testing.
+            </p>
 
-               <article class="project">
-                <div class="project-image">Project Image</div>
-                <h3>High Pressure Fluid Systems</h3>
-                <p>Fluid Systems and Technical Leadership</p>
-            </article>
-            
-            <article class="project">
-                <div class="project-image">Project Image</div>
-                <h3>Personal Rocket Engine</h3>
-                <p>Fluid Systems and Technical Leadership</p>
-            </article>
+            <div class="hero-buttons">
 
-            <article class="project">
-                <div class="project-image">Project Image</div>
-                <h3>Custom Pitot Tube</h3>
-                <p>Design, Analysis and Prototyping</p>
-            </article>
+                <a href="resume.pdf"
+                    class="button primary-button"
+                    target="_blank">
+                    View résumé
+                </a>
+
+                <a href="https://www.linkedin.com/in/reid-borg/"
+                    class="button secondary-button"
+                    target="_blank">
+                    <i class="fa-brands fa-linkedin"></i>
+                    LinkedIn
+                </a>
+
+                <a href="mailto:YOUR_EMAIL"
+                    class="button secondary-button">
+                    <i class="fa-regular fa-envelope"></i>
+                    Contact
+                </a>
+
+            </div>
 
         </div>
 
+
+        <!-- PROFILE PHOTO -->
+
+        <div class="profile-photo">
+
+            <div class="image-placeholder" aria-hidden="true">
+                <i class="fa-regular fa-user"></i>
+                <span>Profile photo</span>
+            </div>
+
+            <img src="Images/Profile.jpg"
+                alt="Reid Borg"
+                onerror="this.style.display='none'">
+
+        </div>
+
+    </header>
+
+
+    <!-- =================================
+         ENGINEERING PROJECTS
+    ================================== -->
+
+    <main class="container">
+
+        <section id="projects" class="projects-section">
+
+            <h2>Engineering Projects</h2>
+
+            <article class="chimera-feature" aria-labelledby="hybrid-rocket-engine">
+                <img class="chimera-rocket-photo" src="Images/Engine%20Test.jpg" alt="Chimera hybrid rocket engine during a test" width="1792" height="828" decoding="async">
+                <div class="chimera-feature-copy">
+                    <h3 id="hybrid-rocket-engine">Chimera | Hybrid Rocket Propulsion</h3>
+                    <p>I led the oxidizer and valve systems work on Chimera, the Queen&rsquo;s Rocket Engineering Team&rsquo;s first flyable hybrid rocket. Our team redesigned the oxidizer feed system, helping raise peak engine thrust from 1.8 kN to 6.3 kN.</p>
+                    <a class="button primary-button" href="Projects/hybrid-rocket-engine.html">View the Chimera project</a>
+                </div>
+            </article>
+
+            <section class="chimera-home-subprojects" aria-labelledby="chimera-subprojects">
+                <h4 id="chimera-subprojects">Chimera subprojects</h4>
+                <div class="chimera-subproject-grid">
+                    <div class="chimera-subproject-row">
+                        <a class="project-card project-card-full-photo" href="Projects/coaxial-sleeve-valve.html">
+                            <div class="project-image">
+                                <img src="Images/coaxial-sleeve-valve.png" alt="CAD view of the coaxial sleeve valve" loading="lazy" decoding="async">
+                            </div>
+                            <h5>Coaxial Sleeve Valve</h5>
+                        </a>
+
+                        <a class="project-card project-card-full-photo" href="Projects/onboard-oxidizer-systems.html">
+                            <div class="project-image">
+                                <img src="Images/Lower%20Valve%20Bay.jpg" alt="Lower valve bay assembly" loading="lazy" decoding="async">
+                            </div>
+                            <h5>Upper and Lower Valve Bays</h5>
+                        </a>
+
+                        <a class="project-card project-card-full-photo" href="Projects/oxidizer-tank.html">
+                            <div class="project-image">
+                                <img src="Images/Oxidizer%20Tank%202.jpg" alt="Chimera oxidizer tank assembly" loading="lazy" decoding="async">
+                            </div>
+                            <h5>Oxidizer Tank</h5>
+                        </a>
+                    </div>
+                    <div class="chimera-subproject-row chimera-subproject-row-tall">
+                        <a class="project-card project-card-full-photo" href="Projects/ground-fill-panel.html">
+                            <div class="project-image">
+                                <img src="Images/Fill%20Panel%20zoomed.jpg" alt="Close-up of the ground fill panel" loading="lazy" decoding="async">
+                            </div>
+                            <h5>Ground Fill Panel</h5>
+                        </a>
+
+                        <a class="project-card project-card-full-photo" href="Projects/vent-fill-valve.html#vent-valve">
+                            <div class="project-image portrait-photo">
+                                <img src="Images/Vent%20Valve%20V1%20Exploded.jpg" alt="Exploded CAD view of the first-generation vent valve" loading="lazy" decoding="async">
+                            </div>
+                            <h5>Vent Valve</h5>
+                        </a>
+
+                        <a class="project-card project-card-full-photo" href="Projects/fill-valve.html">
+                            <div class="project-image portrait-photo-narrow">
+                                <img src="Images/Fill%20Valve%201.jpg" alt="Chimera fill valve" loading="lazy" decoding="async">
+                            </div>
+                            <h5>Fill Valve</h5>
+                        </a>
+
+                        <a class="project-card project-card-full-photo" href="Projects/quick-disconnect-fittings.html">
+                            <div class="project-image portrait-photo">
+                                <img src="Images/QD%20Male.jpg" alt="Male quick-disconnect fitting" loading="lazy" decoding="async">
+                            </div>
+                            <h5>Quick-Disconnect Fittings</h5>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <div class="standalone-projects">
+                <section class="major-project" aria-labelledby="personal-rocket-engine">
+                    <a href="Projects/personal-rocket-engine.html"
+                        class="project-card">
+
+                        <div class="project-image">
+
+                            <div class="image-placeholder" aria-hidden="true">
+                                Personal Rocket Engine
+                            </div>
+
+                            <img src="Images/personal-rocket-engine.JPG" loading="lazy" decoding="async"
+                                alt="Personal Rocket Engine"
+                                onerror="this.style.display='none'">
+
+                        </div>
+
+                        <h3 id="personal-rocket-engine">Personal Liquid Rocket Engine</h3>
+
+                        <p>Independent design, machining, and experimental testing</p>
+
+                    </a>
+                </section>
+
+                <section class="major-project" aria-labelledby="custom-pitot-tube">
+                    <a href="Projects/custom-pitot-tube.html"
+                        class="project-card project-card-full-photo">
+
+                        <div class="project-image">
+
+                            <img src="Images/Pitot%20Tube.png" alt="Custom pitot tube" loading="lazy" decoding="async">
+
+                        </div>
+
+                        <h3 id="custom-pitot-tube">Custom Pitot Tube</h3>
+
+                        <p>Design, Analysis and Prototyping</p>
+
+                    </a>
+                </section>
+            </div>
+
+        </section>
+
+
+
     </main>
 
-    <footer>
-        <p>© Reid Borg | Engineering Portfolio</p>
-    </footer>
 
+    <!-- =================================
+         FOOTER
+    ================================== -->
+
+    <footer class="container footer">
+
+        <p>© Reid Borg | Engineering Portfolio</p>
+
+        <div class="social-links">
+
+            <a href="https://www.linkedin.com/"
+                target="_blank"
+                aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+
+            <a href="mailto:YOUR_EMAIL"
+                aria-label="Email">
+                <i class="fa-regular fa-envelope"></i>
+            </a>
+
+            <a href="https://github.com/borgreid"
+                target="_blank"
+                aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+            </a>
+
+        </div>
+
+    </footer>
 </body>
+
 </html>

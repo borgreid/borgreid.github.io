@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chimera | Hybrid Rocket Propulsion | Reid Borg</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header class="navbar">
+        <nav class="nav-container" aria-label="Portfolio">
+            <a href="../index.html" class="logo">Reid Borg.</a>
+            <div class="nav-links">
+                <a href="../index.html#projects">Engineering Projects</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container project-page">
+        <header class="chimera-hero">
+            <div class="chimera-intro">
+                <h1>Chimera | Hybrid Rocket Propulsion</h1>
+                <p class="chimera-role">Queen&rsquo;s Rocket Engineering Team &middot; Oxidizer and Valve Systems Lead</p>
+                <p>I led the oxidizer and valve systems work for Chimera, the Queen&rsquo;s Rocket Engineering Team&rsquo;s first flyable hybrid rocket. We developed Persistence III, a custom hybrid engine that reached 6.3 kN of peak thrust. My work centred on the system that delivered oxidizer to the engine.</p>
+            </div>
+            <div class="chimera-test-photos">
+                <figure class="project-figure">
+                    <img src="../Images/Engine%20Test.jpg" alt="Chimera hybrid rocket engine during a static fire" decoding="async">
+                    <figcaption>Persistence III static fire</figcaption>
+                </figure>
+            </div>
+        </header>
+
+        <dl class="chimera-metrics">
+            <div>
+                <dt>Peak thrust</dt>
+                <dd>6.3 kN</dd>
+            </div>
+            <div>
+                <dt>Total impulse</dt>
+                <dd>15.6 kN&middot;s</dd>
+            </div>
+            <div>
+                <dt>Tank-to-injector pressure drop</dt>
+                <dd>15 psi</dd>
+            </div>
+        </dl>
+
+        <div class="chimera-detail-layout">
+            <section class="chimera-narrative" aria-labelledby="feed-system">
+                <h2 id="feed-system">The feed system was limiting thrust</h2>
+                <p>During the previous season&rsquo;s static fire, the engine peaked at 1.8 kN. The team measured more than 250 psi of pressure loss between the oxidizer tank and the injector. That restricted oxidizer flow and limited engine performance.</p>
+                <p>I led the redesign of the oxidizer and valve systems to reduce that loss within Chimera&rsquo;s 6.2-inch airframe. Our team developed three custom pneumatically actuated valves to fill the tank, vent it, and deliver oxidizer to the engine during firing. The main oxidizer valve used a coaxial sleeve design with roughly 78% more nominal flow area than the previous valve. With the redesigned feed system, the tank-to-injector pressure drop fell to 15 psi.</p>
+            </section>
+            <div class="chimera-video">
+                <iframe src="https://www.youtube-nocookie.com/embed/RuNrBih-APw"
+                    title="Chimera project video" loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <a class="chimera-link" href="https://youtu.be/RuNrBih-APw">Watch on YouTube</a>
+            </div>
+        </div>
+
+        <section class="chimera-specifications" aria-labelledby="vehicle-specifications">
+            <h2 id="vehicle-specifications">Vehicle specifications</h2>
+            <table aria-labelledby="vehicle-specifications">
+                <thead>
+                    <tr><th scope="col">Specification</th><th scope="col">Value</th></tr>
+                </thead>
+                <tbody>
+                    <tr><th scope="row">Airframe diameter</th><td>6.2 in</td></tr>
+                    <tr><th scope="row">Target apogee</th><td>11,000 ft</td></tr>
+                    <tr><th scope="row">Predicted apogee</th><td>10,550 ft</td></tr>
+                    <tr><th scope="row">Maximum velocity</th><td>Approximately 800 ft/s (Mach 0.7)</td></tr>
+                    <tr><th scope="row">Rail-exit velocity</th><td>128 ft/s on a 30 ft rail</td></tr>
+                    <tr><th scope="row">Minimum stability margin</th><td>1.94 calibers at rail exit</td></tr>
+                    <tr><th scope="row">Propellant load</th><td>9.6 kg nitrous oxide (N&#8322;O) and 2.35 kg ABS fuel</td></tr>
+                    <tr><th scope="row">Specific impulse</th><td>179 s</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="chimera-home-subprojects" aria-labelledby="chimera-systems">
+            <h2 id="chimera-systems">What my team built</h2>
+            <div class="chimera-subproject-grid">
+                <div class="chimera-subproject-row">
+                    <a class="project-card project-card-full-photo" href="coaxial-sleeve-valve.html">
+                        <div class="project-image">
+                            <img src="../Images/coaxial-sleeve-valve.png" alt="CAD view of the coaxial sleeve valve" loading="lazy" decoding="async">
+                        </div>
+                        <h3>Coaxial Sleeve Valve</h3>
+                    </a>
+
+                    <a class="project-card project-card-full-photo" id="valve-bays" href="onboard-oxidizer-systems.html">
+                        <div class="project-image">
+                            <img src="../Images/Lower%20Valve%20Bay.jpg" alt="Lower valve bay assembly" loading="lazy" decoding="async">
+                        </div>
+                        <h3>Upper and Lower Valve Bays</h3>
+                    </a>
+
+                    <a class="project-card project-card-full-photo" id="oxidizer-tank" href="oxidizer-tank.html">
+                        <div class="project-image">
+                            <img src="../Images/Oxidizer%20Tank%202.jpg" alt="Chimera oxidizer tank assembly" loading="lazy" decoding="async">
+                        </div>
+                        <h3>Oxidizer Tank</h3>
+                    </a>
+                </div>
+                <div class="chimera-subproject-row chimera-subproject-row-tall">
+                    <a class="project-card project-card-full-photo" id="ground-fill-panel" href="ground-fill-panel.html">
+                        <div class="project-image">
+                            <img src="../Images/Fill%20Panel%20zoomed.jpg" alt="Close-up of the ground fill panel" loading="lazy" decoding="async">
+                        </div>
+                        <h3>Ground Fill Panel</h3>
+                    </a>
+
+                    <a class="project-card project-card-full-photo" href="vent-fill-valve.html#vent-valve">
+                        <div class="project-image portrait-photo">
+                            <img src="../Images/Vent%20Valve%20V1%20Exploded.jpg" alt="Exploded CAD view of the first-generation vent valve" loading="lazy" decoding="async">
+                        </div>
+                        <h3>Vent Valve</h3>
+                    </a>
+
+                    <a class="project-card project-card-full-photo" href="fill-valve.html">
+                        <div class="project-image portrait-photo-narrow">
+                            <img src="../Images/Fill%20Valve%201.jpg" alt="Chimera fill valve" loading="lazy" decoding="async">
+                        </div>
+                        <h3>Fill Valve</h3>
+                    </a>
+
+                    <a class="project-card project-card-full-photo" href="quick-disconnect-fittings.html">
+                        <div class="project-image portrait-photo">
+                            <img src="../Images/QD%20Male.jpg" alt="Male quick-disconnect fitting" loading="lazy" decoding="async">
+                        </div>
+                        <h3>Quick-Disconnect Fittings</h3>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="chimera-gallery" aria-labelledby="chimera-photos">
+            <h2 id="chimera-photos">Chimera photos</h2>
+            <div class="chimera-gallery-grid">
+                <figure class="project-figure">
+                    <img src="../Images/Engine%20Static%20Fire%20CAD.jpg" alt="Engine test setup CAD" loading="lazy" decoding="async">
+                    <figcaption>Engine test setup CAD</figcaption>
+                </figure>
+                <figure class="project-figure">
+                    <img src="../Images/LC%20black%20flag.png" alt="Launch Canada black flag" loading="lazy" decoding="async">
+                    <figcaption>Launch Canada black flag</figcaption>
+                </figure>
+                <figure class="project-figure">
+                    <img src="../Images/HF4%20Static%20fire%20team.jpg" alt="HF4 static fire team" loading="lazy" decoding="async">
+                    <figcaption>HF4 static fire team</figcaption>
+                </figure>
+                <figure class="project-figure">
+                    <img src="../Images/Rocket%20Setup.png" alt="Rocket setup" loading="lazy" decoding="async">
+                    <figcaption>Rocket setup</figcaption>
+                </figure>
+                <figure class="project-figure">
+                    <img src="../Images/Rocket%20Labelled.png" alt="Labelled view of Chimera" loading="lazy" decoding="async">
+                    <figcaption>Labelled view of Chimera</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer class="container footer">
+        <p>&copy; Reid Borg | Engineering Portfolio</p>
+    </footer>
+</body>
+</html>
